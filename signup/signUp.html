@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="signupstyle.css"/>
+</head>
+<body>      
+        <form class="signup_form">
+            <h1>SignUp</h1>
+            <h2>fill the form</h2>
+            <div class="signup_inputs" >
+                <label for="firstName"> First Name</label>
+                <input class="signup_input" name="firstName" type="text" placeholder="Type your FirstName"/>
+            </div>
+            <div class="signup_inputs">
+                <label for="lastName"> Last Name</label>
+                <input class="signup_input"  name="lastName" type="text" placeholder="Type your LastName"/>
+            </div>
+            <div class="signup_inputs">
+                <label for="email">Email</label>
+                <input  class="signup_input"  name="email"  type="email" placeholder="Type your email"/>
+            </div>
+            <div class="signup_inputs">
+                <label for="password">password</label>
+                <input class="signup_input"  name="password" type="password" placeholder="Type your password"/>
+            </div>
+            <div class="signup_inputs">
+                <label for="gender">Choose Your Gender</label>
+                <input  name="gender" type="radio" value="male">Male</input>
+                <input  name="gender" type="radio" value="female">Female</input>
+            </div>
+            <div class="signup_inputs">
+                <input class="signup_btn" type="submit" value="create account"/>
+            </div>
+        </form>
+    </body>
+</html>
